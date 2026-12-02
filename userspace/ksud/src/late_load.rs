@@ -1,7 +1,7 @@
 use anyhow::{Context, Result};
 use log::{info, warn};
 use rustix::cstr;
-use std::{process::Command, time::Instant};
+use std::process::Command;
 
 use crate::module::{ScriptWait, handle_updated_modules, prune_modules};
 use crate::{assets, defs, init_event, metamodule, restorecon, utils};
@@ -109,8 +109,8 @@ pub fn run(package_name: &String, kmi: Option<String>, allow_shell: bool) -> Res
         warn!("init features failed: {e}");
     }
 
-    // 8. Execute late-load stage scripts with a shared boot deadline
-    let wait = ScriptWait::Until(Instant::now() + defs::BOOT_STAGE_TIMEOUT);
+    // 8. Execute late-load stage scripts
+    let wait = ScriptWait::Forever;
     init_event::run_stage("late-load", wait);
 
     // 9. Load system.prop
@@ -123,7 +123,7 @@ pub fn run(package_name: &String, kmi: Option<String>, allow_shell: bool) -> Res
         warn!("execute metamodule mount failed: {e}");
     }
 
-    // 11. Execute post-mount stage scripts using the same deadline
+    // 11. Execute post-mount stage scripts using the same wait
     init_event::run_stage("post-mount", wait);
 
     // 12. Execute service stage scripts (non-blocking)

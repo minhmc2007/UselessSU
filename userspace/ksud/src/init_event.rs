@@ -6,7 +6,7 @@ use crate::{
 };
 use anyhow::{Context, Result};
 use log::{error, info, warn};
-use std::{path::Path, time::Instant};
+use std::path::Path;
 
 pub fn on_post_fs_data() -> Result<()> {
     if let Err(e) = ksucalls::ensure_uapi_version_matched() {
@@ -32,7 +32,7 @@ pub fn on_post_fs_data() -> Result<()> {
     }
 
     let safe_mode = crate::utils::is_safe_mode();
-    let wait = ScriptWait::Until(Instant::now() + defs::BOOT_STAGE_TIMEOUT);
+    let wait = ScriptWait::Forever;
 
     if safe_mode {
         // we should still ensure module directory exists in safe mode
