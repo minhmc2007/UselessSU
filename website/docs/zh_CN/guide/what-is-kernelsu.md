@@ -15,7 +15,3 @@ KernelSU 的主要特点是它是**基于内核的**。KernelSU 运行在内核�
 ## 如何构建 {#how-to-build}
 
 请参考: [如何构建](how-to-build)
-
-## 讨论 {#discussion}
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

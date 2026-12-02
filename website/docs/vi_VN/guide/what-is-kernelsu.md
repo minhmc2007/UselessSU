@@ -15,7 +15,3 @@ Xin hãy xem: [Cách cài đặt](installation)
 ## Cách để build
 
 [Cách để build](how-to-build)
-
-## Thảo luận
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

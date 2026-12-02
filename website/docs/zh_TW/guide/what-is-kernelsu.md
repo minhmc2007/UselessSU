@@ -15,7 +15,3 @@ KernelSU 的主要功能是它是**基於核心的**。 KernelSU 在核心空間
 ## 如何建置 {#how-to-build}
 
 请參閱：[如何建置](how-to-build)
-
-## 討論 {#discussion}
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

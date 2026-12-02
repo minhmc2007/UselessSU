@@ -15,7 +15,3 @@ KernelSU - это root-решение для устройств Android GKI, р�
 ## Как собрать {#how-to-build}
 
 [Как собрать](how-to-build)
-
-## Обсуждение {#discussion}
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

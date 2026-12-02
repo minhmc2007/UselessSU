@@ -15,7 +15,3 @@ KernelSU の最大の特徴は、**カーネルベース**であることです�
 ## ビルド方法
 
 [ビルドするには](../../guide/how-to-build)
-
-## ディスカッション
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

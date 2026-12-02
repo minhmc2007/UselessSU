@@ -15,7 +15,3 @@ Silakan merujuk ke: [Installation](installation)
 ## Bagaimana cara men-buildnya
 
 [How to build](how-to-build)
-
-## Diskusi
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)

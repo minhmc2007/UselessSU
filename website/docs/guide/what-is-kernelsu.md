@@ -15,7 +15,3 @@ See [Installation](installation.md).
 ## How to build KernelSU?
 
 See [How to build](how-to-build.md).
-
-## Discussion
-
-- Telegram: [@KernelSU](https://t.me/KernelSU)
